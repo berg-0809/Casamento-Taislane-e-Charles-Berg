@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌤️ Weather Dashboard</h1>
+            <div class="search-container">
+                <input 
+                    type="text" 
+                    id="cityInput" 
+                    placeholder="Enter city name..."
+                    autocomplete="off"
+                >
+                <button id="searchBtn">Search</button>
+                <button id="locationBtn" title="Use current location">📍</button>
+            </div>
+        </header>
+
+        <main>
+            <!-- Current Weather -->
+            <section class="current-weather">
+                <div id="weatherCard" class="weather-card">
+                    <div class="city-info">
+                        <h2 id="cityName">Select a city</h2>
+                        <p id="weatherDesc">Enter a city name to get started</p>
+                    </div>
+                    <div class="temp-display">
+                        <span id="temp" class="temperature">--</span>
+                        <span class="unit">°C</span>
+                    </div>
+                    <div class="weather-icon">
+                        <img id="weatherIcon" src="" alt="Weather icon">
+                    </div>
+                </div>
+
+                <!-- Weather Details -->
+                <div class="weather-details">
+                    <div class="detail-card">
+                        <span class="label">Feels Like</span>
+                        <span id="feelsLike" class="value">--°C</span>
+                    </div>
+                    <div class="detail-card">
+                        <span class="label">Humidity</span>
+                        <span id="humidity" class="value">--%</span>
+                    </div>
+                    <div class="detail-card">
+                        <span class="label">Wind Speed</span>
+                        <span id="windSpeed" class="value">-- m/s</span>
+                    </div>
+                    <div class="detail-card">
+                        <span class="label">Pressure</span>
+                        <span id="pressure" class="value">-- hPa</span>
+                    </div>
+                    <div class="detail-card">
+                        <span class="label">UV Index</span>
+                        <span id="uvIndex" class="value">--</span>
+                    </div>
+                    <div class="detail-card">
+                        <span class="label">Visibility</span>
+                        <span id="visibility" class="value">-- km</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 5-Day Forecast -->
+            <section class="forecast-section">
+                <h3>5-Day Forecast</h3>
+                <div id="forecastContainer" class="forecast-container">
+                    <p class="placeholder">Forecast data will appear here</p>
+                </div>
+            </section>
+
+            <!-- Hourly Forecast -->
+            <section class="hourly-section">
+                <h3>24-Hour Forecast</h3>
+                <div id="hourlyContainer" class="hourly-container">
+                    <p class="placeholder">Hourly data will appear here</p>
+                </div>
+            </section>
+
+            <!-- Error Message -->
+            <div id="errorMessage" class="error-message"></div>
+        </main>
+
+        <footer>
+            <p>Weather data provided by OpenWeatherMap API</p>
+            <p>Built with ❤️ for weather enthusiasts</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
